@@ -1,0 +1,54 @@
+# Credentials — never commit these
+kaggle.json
+.env
+*.env
+secrets.toml
+.streamlit/secrets.toml
+
+# Hugging Face tokens / API keys
+hf_token.txt
+*.key
+
+# Large model artifacts (upload to HF Hub instead)
+*.bin
+*.safetensors
+*.joblib
+*.onnx
+*.pt
+*.pth
+best_vit_model/
+plant_disease_vit/
+plant_disease_vit.zip
+
+# Dataset (download via Kaggle in the notebook)
+plant_data/
+*.csv.gz
+PlantVillage/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# macOS
+.DS_Store
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+
+# Streamlit local cache
+.streamlit/
