@@ -10,7 +10,7 @@ st.title("🌿 AI Plant Doctor")
 st.caption("Plant Disease Detection and Intelligent Care Assistant")
 st.write("Upload a plant leaf image to receive a model prediction and an AI-generated explanation.")
 
-MODEL_REPO = os.getenv("MODEL_REPO", "YOUR_HF_USERNAME/plant-disease-vit")
+MODEL_REPO = os.getenv("MODEL_REPO", "DScomp380/vit-b16-plant_village")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 @st.cache_resource
@@ -19,10 +19,6 @@ def load_model(repo):
     model = ViTForImageClassification.from_pretrained(repo)
     model.eval()
     return processor, model
-
-if MODEL_REPO.startswith("YOUR_"):
-    st.warning("Set MODEL_REPO to your uploaded Hugging Face model repository before deployment.")
-    st.stop()
 
 uploaded = st.file_uploader("Upload a leaf image", type=["jpg", "jpeg", "png"])
 if uploaded:
