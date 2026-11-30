@@ -10,7 +10,7 @@ st.caption("Plant Disease Detection and Intelligent Care Assistant")
 st.write("Upload a plant leaf image to receive a model prediction and an AI-generated explanation.")
 
 MODEL_REPO   = os.getenv("MODEL_REPO",   "DScomp380/vit-b16-plant_village")
-GROQ_MODEL   = os.getenv("GROQ_MODEL",   "llama-3.3-70b-versatile")
+GROQ_MODEL   = os.getenv("GROQ_MODEL",   "llama3-70b-8192")
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 @st.cache_resource
